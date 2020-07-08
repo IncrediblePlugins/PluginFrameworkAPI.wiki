@@ -8,3 +8,6 @@ Add `enabled: false` to the item.
 
 2. Set custom model data:\
 Add `model-data: NUMBER` to the item.
+
+3. Set item amount
+Add `amount: NUMBER` to the item.
