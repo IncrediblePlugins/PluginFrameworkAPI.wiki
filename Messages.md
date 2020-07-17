@@ -46,4 +46,18 @@ How to configure custom text:
 * Suggest command:\
 `[T]Custom text[H]This is a hover[/H][SC]Lands help[/SC][/T]`
 
+***
+
+#### Example Usage:
+
+        [T]&7Player&3 {player} &7invited you to join their land&2 {land}&7.[H]&7Click to open your invites menu.[/H][C]lands invites[/C][/T] &7Taxes:&c 
+        ${tax}
+
+          [T]&2Accept &8[&8CLICK&8][H]&7Click here to accept this invite.[/H][C]lands accept {land}[/C][/T]
+          [T]&cDeny &8[&8CLICK&8][H]&7Click here to deny this invite.[/H][C]lands deny {land}[/C][/T]
+
+
+#### Will display as:
+
+![Result of the example above.](https://i.imgur.com/BeOkyZs.png)
 
