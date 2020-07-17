@@ -27,4 +27,23 @@ Set them to a empty string:
 
 The welcome messages won't display anymore.
 
+### Clickable Chat Messages
+You can make every chat message clickable. Means you can set a hover, command or suggested command (copy to cmd input).
+Please note that this is not applicable to general strings like prefix etc.
+
+How to configure custom text:
+
+1. Syntax for custom text:\
+`[T]Custom text[/T]`
+
+2. Hover:\
+`[T]Custom text[H]This is a hover[/H][/T]`
+
+3. Command: 
+* Execute command:\
+`[T]Custom text[H]This is a hover[/H][C]Lands help[/C][/T]`
+
+* Suggest command:\
+`[T]Custom text[H]This is a hover[/H][SC]Lands help[/SC][/T]`
+
 
