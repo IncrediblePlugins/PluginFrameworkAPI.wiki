@@ -9,15 +9,15 @@ Insert `#t#` (Title) or `#c#` (Actionbar) in front of the message:
 
       pvp-warning: '#t#&cYou entered a pvp zone.'
 
-Titles also accept {newline} to go into a new line.
+Titles and chat messages also accept [newline] to go into a new line.
 
 
 ### Disabling messages
 Example: Disabling land enter messages in Lands:
 
     enter:
-      land: '#t#&2&l{land}{newline}&3{title}'
-      safezone: '#t#&2&l{land}{newline}{title}'
+      land: '#t#&2&l{land}[newline]&3{title}'
+      safezone: '#t#&2&l{land}[newline]{title}'
 
 Set them to a empty string:
 
