@@ -1,5 +1,6 @@
 GUI file: /plugins/PLUGINNAME/Language
 
+# Item Options
 All of our GUI menus feature full customisation of the whole item language and also positions etc.\
 Here are some hidden features:
 
@@ -11,3 +12,32 @@ Add `model-data: NUMBER` to the item.
 
 3. Set item amount\
 Add `amount: NUMBER` to the item.
+
+# Add your own Items to a Menu
+1. Add the `custom` section to the menu in your GUI file.
+2. Configure the item like default items.
+````
+  main:
+    title: '&8Main Menu'
+    size: 27
+
+    custom:
+      test:
+        name: '&7Name'
+        lore:
+        - '&7Lore'
+        material: STONE
+        slot: 12
+
+    s:
+      lands:
+        name: '&8> &2Lands'
+        lore:
+        - '&7View all your lands.'
+        - ' '
+        - '&8- &7This includes your own'
+        - '  &7lands and lands, in which'
+        - '  &7you''re just a member.'
+        material: STONE
+        slot: 11
+````
