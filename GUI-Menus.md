@@ -13,6 +13,9 @@ Add `model-data: NUMBER` to the item.
 3. Set item amount\
 Add `amount: NUMBER` to the item.
 
+4. Disable a item\
+Add `enabled: false` to the item.
+
 # Add your own Items to a Menu
 1. Add the `custom` section to the menu in your GUI file.
 2. Configure the item like default items.
