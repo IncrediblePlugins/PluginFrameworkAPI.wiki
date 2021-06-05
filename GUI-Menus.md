@@ -1,20 +1,18 @@
 GUI file: /plugins/PLUGINNAME/Language
 
-# Item Options
+# Hidden Item Options
 All of our GUI menus feature full customisation of the whole item language and also positions etc.\
 Here are some hidden features:
 
-1. Disable items:\
+* Disable items:\
 Add `enabled: false` to the item.
 
-2. Set custom model data:\
+* Set custom model data:\
 Add `model-data: NUMBER` to the item.
 
-3. Set item amount\
+* Set item amount\
 Add `amount: NUMBER` to the item.
 
-4. Disable a item\
-Add `enabled: false` to the item.
 
 # Add your own Items to a Menu
 1. Add the `custom` section to the menu in your GUI file.
