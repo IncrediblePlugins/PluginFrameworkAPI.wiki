@@ -64,4 +64,9 @@ How to configure custom text:
 
 # Filter Swear Words and forbidden Names
 Edit the 'swear-words' list in your language file.
-
+Example:
+````
+swear-words:
+  - 'test'
+  - 'test2'
+````
