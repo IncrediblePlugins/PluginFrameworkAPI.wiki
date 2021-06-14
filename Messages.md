@@ -1,6 +1,6 @@
 Messages file: /plugins/PLUGINNAME/Language
 
-### Display a Message as a Title or Actionbar
+# Display a Message as a Title or Actionbar
 Example:
 
       pvp-warning: '&cYou entered a pvp zone.'
@@ -12,7 +12,7 @@ Insert `#t#` (Title) or `#c#` (Actionbar) in front of the message:
 Titles and chat messages also accept [newline] to go into a new line.
 
 
-### Disabling messages
+# Disable messages
 Example: Disabling land enter messages in Lands:
 
     enter:
@@ -27,7 +27,7 @@ Set them to a empty string:
 
 The welcome messages won't display anymore.
 
-### Clickable Chat Messages
+# Clickable Chat Messages
 You can make every chat message clickable. Means you can set a hover, command or suggested command (copy to cmd input).
 Please note that this is not applicable to general strings like prefix etc.
 
@@ -60,4 +60,8 @@ How to configure custom text:
 #### Will display as:
 
 ![Result of the example above.](https://i.imgur.com/BeOkyZs.png)
+
+
+# Filter Swear Words and forbidden Names
+Edit the 'swear-words' list in your language file.
 
