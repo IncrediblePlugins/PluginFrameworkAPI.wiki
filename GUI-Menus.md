@@ -13,6 +13,9 @@ Add `model-data: NUMBER` to the item.
 * Set item amount\
 Add `amount: NUMBER` to the item.
 
+* Display as enchanted\
+Add `enchanted: true` to the item.
+
 
 # Add your own Items to a Menu
 1. Add the `custom` section to the menu in your GUI file.
@@ -29,6 +32,7 @@ Add `amount: NUMBER` to the item.
         - '&7Lore'
         material: STONE
         slot: 12
+        enchanted: true
 
     s:
       lands:
@@ -39,6 +43,6 @@ Add `amount: NUMBER` to the item.
         - '&8- &7This includes your own'
         - '  &7lands and lands, in which'
         - '  &7you''re just a member.'
-        material: STONE
+        material: GRASS
         slot: 11
 ````
