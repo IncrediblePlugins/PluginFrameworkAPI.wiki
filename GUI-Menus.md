@@ -1,6 +1,6 @@
 GUI file: /plugins/PLUGINNAME/Language
 
-# Hidden Item Options
+# Optional Item Parameters
 All of our GUI menus feature full customisation of the whole item language and also positions etc.\
 Here are some hidden features:
 
