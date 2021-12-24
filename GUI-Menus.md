@@ -1,11 +1,11 @@
 GUI file: /plugins/PLUGINNAME/Language
 
 # Hex Colors
-You can use hex colors by insterting them in this format: `{hex}`\
+You can use hex colors by inserting them in this format: `{hex}`\
 Example: {#4287f5}
 
 # Optional Item Parameters
-All of our GUI menus feature full customisation of the whole item language and also positions etc.\
+All of our GUI menus feature full customization of the whole item language and also positions etc.\
 Here are some hidden features:
 
 * Disable items:\
@@ -52,4 +52,4 @@ Add `enchanted: true` to the item.
 ````
 
 # Conflicting Slot Ranges
-If you get a warning in your console that two items have conflicting slot ranges, then you need to edit your GUI file. Find the conflicting items and edit their slots in a way that they don't overlap. Otherwise one of the two items won't be displayed. 
+If you get a warning in your console that two items have conflicting slot ranges, then you need to edit your GUI file. Find the conflicting items and edit their slots in a way that they don't overlap. Otherwise, one of the two items won't be displayed. 
