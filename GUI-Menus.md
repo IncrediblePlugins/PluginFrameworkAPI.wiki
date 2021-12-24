@@ -1,5 +1,9 @@
 GUI file: /plugins/PLUGINNAME/Language
 
+# Hex Colors
+You can use hex colors by insterting them in this format: `{hex}`\
+Example: {#4287f5}
+
 # Optional Item Parameters
 All of our GUI menus feature full customisation of the whole item language and also positions etc.\
 Here are some hidden features:
