@@ -12,7 +12,7 @@ Insert `#t#` (Title) or `#c#` (Actionbar) in front of the message:
 Titles and chat messages also accept [newline] to go into a new line.
 
 # Hex Colors
-You can use hex colors by insterting them in this format: `{hex}`\
+You can use hex colors by inserting them in this format: `{hex}`\
 Example: {#4287f5}
 
 # Disable messages
