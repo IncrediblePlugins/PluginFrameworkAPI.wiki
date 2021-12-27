@@ -15,6 +15,10 @@ Titles and chat messages also accept [newline] to go into a new line.
 You can use hex colors by inserting them in this format: `{hex}`\
 Example: {#4287f5}
 
+# PlaceholderAPI
+You can use placeholders from 3rd party plugins via PlaceholderAPI in chat messages.
+Currently, GUI menus don't support this.
+
 # Disable messages
 Example: Disabling land enter messages in Lands:
 
