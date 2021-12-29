@@ -5,7 +5,7 @@ Example:
 
       pvp-warning: '&cYou entered a pvp zone.'
 
-Insert `#t#` (Title) or `#c#` (Actionbar) in front of the message:
+Insert `#t#` (title) or `#c#` (actionbar) in front of the message:
 
       pvp-warning: '#t#&cYou entered a pvp zone.'
 
@@ -18,21 +18,6 @@ Example: {#4287f5}
 # PlaceholderAPI
 You can use placeholders from 3rd party plugins via PlaceholderAPI in chat messages.
 Currently, GUI menus don't support this.
-
-# Disable messages
-Example: Disabling land enter messages in Lands:
-
-    enter:
-      land: '#t#&2&l{land}[newline]&3{title}'
-      safezone: '#t#&2&l{land}[newline]{title}'
-
-Set them to a empty string:
-
-    enter:
-      land: ''
-      safezone: ''
-
-The welcome messages won't display anymore.
 
 # Clickable Chat Messages
 You can make every chat message clickable. Means you can set a hover, command or suggested command (copy to cmd input).
@@ -68,6 +53,33 @@ How to configure custom text:
 
 ![Result of the example above.](https://i.imgur.com/BeOkyZs.png)
 
+# Disable messages
+Example: Disabling land enter messages in Lands:
+
+    enter:
+      land: '#t#&2&l{land}[newline]&3{title}'
+      safezone: '#t#&2&l{land}[newline]{title}'
+
+Set them to a empty string:
+
+    enter:
+      land: ''
+      safezone: ''
+
+The welcome messages won't display anymore.
+
+# Disable the prefix for a specific Message
+Just insert `[noprefix]` in front of the message. Example:
+```
+      info: |
+        [NoPrefix]
+        &7&m━━━━━━━━━<━&r &5&lRent Area &7&m━>━━━━━━━━━
+        [T]&7Land:&a {land} &8[&8CLICK&8][H]&7Click here to visualize this area.[/H][C]lands view here[/C][/T]
+         &7Area:&6 {area}
+         &7Cost:&c {cost} &7each {time}
+         &8Max time: {max}
+        &7&m━━━━━━━━━<━&r &5&lRent Area &7&m━>━━━━━━━━━
+```
 
 # Filter Swear Words and forbidden Names
 Edit the 'swear-words' list in your language file.
