@@ -5,7 +5,7 @@ Example:
 
       pvp-warning: '&cYou entered a pvp zone.'
 
-Insert `#t#` (title) or `#c#` (actionbar) in front of the message:
+Insert `#t#` (title) or `#a#` (actionbar) in front of the message:
 
       pvp-warning: '#t#&cYou entered a pvp zone.'
 
