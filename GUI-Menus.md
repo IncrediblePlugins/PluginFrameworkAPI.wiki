@@ -34,6 +34,41 @@ These items trigger a complete refresh of the menu when clicked. In the default 
 ### Placeholder
 Item keys starting with the "placeholder_" prefix are placeholders.
 
+# Common Section
+The common section lets you define items that will apply to every menu.
+Items in the default configuration may not apply to every menu. Only menus that they're meant to apply. In the default configuration, all menus have the same size of 45. Therefore, this size is specified here. You can override any item or setting of the common section in the menu of your choice. 
+[How to add your own items.](https://github.com/Angeschossen/General/wiki/GUI-Menus/_edit#add-your-own-items-to-a-menu)
+
+````
+common:
+  size: 45
+  entries: 10-36
+  items:
+    default:
+      back:
+        name: '&c&lBack'
+        lore:
+        - '&8✖ &7Go back to'
+        - '   &7{back}.'
+        material: RED_STAINED_GLASS_PANE
+        slots: 37
+      refresh_page_previous:
+        name: '&c&lPrevious Page'
+        lore:
+        - '&8✖ &7Go to previous page:&3 {previous}'
+        material: ARROW
+        slots: 39
+      refresh_page_next:
+        name: '&a&lNext Page'
+        lore:
+        - '&8✖ &7Go to next page:&3 {next}'
+        material: ARROW
+        slots: 44
+      placeholder_1:
+        material: GRAY_STAINED_GLASS_PANE
+        slots: 1-45
+````
+
 # Optional Item Parameters
 All of our GUI menus feature full customization of the whole item language and also positions etc.\
 Here are some hidden features:
