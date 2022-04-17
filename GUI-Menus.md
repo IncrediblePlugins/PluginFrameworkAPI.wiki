@@ -12,6 +12,13 @@ slots:
   - '7'
   - '8-9'
 ````
+It's exactly the same for the list menus entries definitions:
+````
+entries: 
+  - '1-5'
+  - '7'
+  - '8-9'
+````
 
 # Optional Item Parameters
 All of our GUI menus feature full customization of the whole item language and also positions etc.\
