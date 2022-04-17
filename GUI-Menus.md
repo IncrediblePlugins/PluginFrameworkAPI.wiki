@@ -1,5 +1,8 @@
 GUI file: /plugins/PLUGINNAME/Language
 
+# PlaceholderAPI Placeholders
+PlaceholderAPI placeholders are supported in all menus, titles, items and commands.
+
 # Hex Colors
 You can use hex colors by inserting them in this format: `{hex}`\
 Example: {#4287f5}
