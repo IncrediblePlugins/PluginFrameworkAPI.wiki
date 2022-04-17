@@ -20,6 +20,20 @@ entries:
   - '8-9'
 ````
 
+# Item Types
+### Entry
+Item keys starting with the "entry_" prefix apply to list menus in the defined entries ranges.
+
+### Child
+Child items appear as feedback when clicking on specific items. For example, letting a player know that they can't untrust a claim owner.
+These items are temporary and will disappear after 1.5 + 1.5 * lore length seconds.
+
+### Refresh
+These items trigger a complete refresh of the menu when clicked. In the default configuration, they're mostly used in list menus.
+
+### Placeholder
+Item keys starting with the "placeholder_" prefix are placeholders.
+
 # Optional Item Parameters
 All of our GUI menus feature full customization of the whole item language and also positions etc.\
 Here are some hidden features:
