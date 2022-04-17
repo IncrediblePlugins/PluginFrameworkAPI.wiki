@@ -4,21 +4,43 @@ GUI file: /plugins/PLUGINNAME/Language
 You can use hex colors by inserting them in this format: `{hex}`\
 Example: {#4287f5}
 
+# Slots
+You can combine slot ranges. This includes slots for items and slots for list entries. Example:
+````
+slots: 
+  - '1-5'
+  - '7'
+  - '8-9'
+````
+
 # Optional Item Parameters
 All of our GUI menus feature full customization of the whole item language and also positions etc.\
 Here are some hidden features:
 
-* Disable items:\
+### Disable Items:
 Add `enabled: false` to the item.
 
-* Set custom model data:\
+### Set custom Model-Data:
 Add `model-data: NUMBER` to the item.
 
-* Set item amount\
+### Set Item Amount
 Add `amount: NUMBER` to the item.
 
-* Display as enchanted\
+### Display as enchanted
 Add `enchanted: true` to the item.
+
+### Execute commands at Click
+This supports PlaceholderAPI placeholders.
+````
+        item:
+          name: 'Name'
+          lore:
+          - 'Lore'
+          material: STONE
+          slots: 26
+          commands:
+          - 'say test'
+````
 
 
 # Add your own Items to a Menu
@@ -27,28 +49,28 @@ Add `enchanted: true` to the item.
 ````
   main:
     title: '&8Main Menu'
-    size: 27
-
-    custom:
-      test:
-        name: '&7Name'
-        lore:
-        - '&7Lore'
-        material: STONE
-        slot: 12
-        enchanted: true
-
-    s:
-      lands:
-        name: '&8> &2Lands'
-        lore:
-        - '&7View all your lands.'
-        - ' '
-        - '&8- &7This includes your own'
-        - '  &7lands and lands, in which'
-        - '  &7you''re just a member.'
-        material: GRASS
-        slot: 11
+    items:
+      default:
+        lands:
+          name: '&2&lYour Lands'
+          lore:
+          - '&8✖ &7Manage your lands:'
+          - '   &7This includes your own lands'
+          - '   &7and lands, in which you''re'
+          - '   &7trusted.'
+          - ''
+          - '    &8• &7Own: {own}'
+          - '    &8• &7Trusted: {trusted}'
+          material: GRASS_BLOCK
+          slots: 20
+        
+      custom:
+        my-item:
+          name: 'Name'
+          lore:
+          - 'Lore'
+          material: STONE
+          slots: 26
 ````
 
 # Conflicting Slot Ranges
