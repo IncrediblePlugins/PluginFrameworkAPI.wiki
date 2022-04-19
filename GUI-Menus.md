@@ -1,4 +1,4 @@
-### Some features mentioned on this page are a preview of the next version of the plugin and might not yet be available for the plugin you're using.
+### Some features mentioned on this page are a preview of the next minor (x.minor.z) version of the plugin and might not yet be available for the plugin you're using.
 
 # General
 The GUI file is located under: /plugins/PLUGINNAME/Language
