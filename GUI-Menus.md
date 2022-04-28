@@ -49,6 +49,10 @@ Items in the default configuration may not apply to every menu. Only menus that 
 common:
   size: 45
   entries: 10-36
+  # Automatically correct slots if menus, that inherit items from this section, have a smaller size?
+  # If this is disabled, items, which slots go over the menu size, will be set to slot 0 instead.
+  # To manually override the slots for a common item in a menu, just define this item in the custom section of the menu.
+  auto-correct: true
   items:
     default:
       back:
