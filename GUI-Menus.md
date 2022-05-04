@@ -42,8 +42,8 @@ Item keys starting with the "placeholder_" prefix are placeholders.
 
 # Common Section
 The common section lets you define items that will apply to every menu.
-Items in the default configuration may not apply to every menu. Only menus that they're meant to apply. In the default configuration, all menus have the same size of 45. Therefore, this size is specified here. You can override any item or setting of the common section in the menu of your choice. 
-[How to add your own items.](https://github.com/Angeschossen/General/wiki/GUI-Menus/_edit#add-your-own-items-to-a-menu)
+Items in the default configuration may not apply to every menu. Only menus that they're meant to apply. In the default configuration, all menus have the same size of 45. Therefore, this size is specified here. You can override any item or setting of the common section in the menu of your choice, by following the instructions here: 
+[How to add your own items.](https://github.com/Angeschossen/General/wiki/GUI-Menus/#add-your-own-items-to-a-menu)
 
 ````
 common:
