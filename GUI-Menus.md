@@ -111,7 +111,7 @@ This supports PlaceholderAPI placeholders.
 
 # Add your own Items to a Menu
 1. Add the `custom` section to the menu in your GUI file.
-2. Configure the item like default items.
+2. Configure the in the same format as default items. You can also override items from the [common section](https://github.com/Angeschossen/General/wiki/GUI-Menus/#common-section).
 ````
   main:
     title: '&8Main Menu'
