@@ -1,0 +1,1 @@
+Translations can be found in our Discord, by executing the /translations command in the Discord server.
