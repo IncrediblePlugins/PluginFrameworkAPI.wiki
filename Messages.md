@@ -1,15 +1,17 @@
 Messages file: /plugins/PLUGINNAME/Language
 
-# Display a Message as a Title or Actionbar
-Example:
+# Display a Message
+## As a Title
+Just add `#t#` in front of the message.\
+Example: pvp-warning: `'#t#&cYou entered a pvp zone.[newline]Subtitle (optional)[newline]Actionbar (optional)'`
 
-      pvp-warning: '&cYou entered a pvp zone.'
+## As an Actionbar
+Just add `#a#` in front of the message.\
+Example: pvp-warning: `'#a#&cYou entered a pvp zone.'`
 
-Insert `#t#` (title) or `#a#` (actionbar) in front of the message:
-
-      pvp-warning: '#t#&cYou entered a pvp zone.'
-
-Titles and chat messages also accept [newline] to go into a new line.
+## As a Bossbar
+Just add `#b#` in front of the message.\
+Example: pvp-warning: `'#b#&cYou entered a pvp zone.'`
 
 # Hex Colors
 You can use hex colors by inserting them in this format: `{hex}`\
