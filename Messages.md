@@ -11,7 +11,8 @@ Example: pvp-warning: `'#a#&cYou entered a pvp zone.'`
 
 ## As a Bossbar
 Just add `#b#` in front of the message.\
-Example: pvp-warning: `'#b#&cYou entered a pvp zone.'`
+Example: pvp-warning: `'#b#[config]color:green,style:solid,time:6[/config]&cYou entered a pvp zone.'`\
+Whereas color, style and time are optional configuration options. This bossbar would be solid, green and would last 6 seconds.
 
 # Hex Colors
 You can use hex colors by inserting them in this format: `{hex}`\
