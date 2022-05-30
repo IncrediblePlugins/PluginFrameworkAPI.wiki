@@ -94,7 +94,7 @@ Add `amount: NUMBER` to the item.
 ### Display as enchanted
 Add `enchanted: true` to the item.
 
-### Execute commands at Click
+### Execute Commands at Click
 This supports PlaceholderAPI placeholders.
 ````
         item:
