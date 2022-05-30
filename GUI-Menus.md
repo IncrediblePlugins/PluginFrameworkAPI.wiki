@@ -80,7 +80,7 @@ common:
 
 # Optional Item Parameters
 All of our GUI menus feature full customization of the whole item language and also positions etc.\
-Here are some hidden features:
+Here are some optional item parameters, which can be added to items:
 
 ### Disable Items:
 Add `enabled: false` to the item.
