@@ -4,6 +4,9 @@ The GUI file is located under: /plugins/PLUGINNAME/Language
 # PlaceholderAPI Placeholders
 PlaceholderAPI placeholders are supported in all menus, titles, items and commands.
 
+# Remove a Menu from `/<cmd> menu`
+Add `menu-cmd: false` to the menu.
+
 # Hex Colors
 You can use hex colors by inserting them in this format: `{hex}`\
 Example: {#4287f5}
