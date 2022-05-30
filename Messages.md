@@ -16,8 +16,7 @@ You can use hex colors by inserting them in this format: `{hex}`\
 Example: {#4287f5}
 
 # PlaceholderAPI
-You can use placeholders from 3rd party plugins via PlaceholderAPI in chat messages.
-Currently, GUI menus don't support this.
+You can use placeholders from 3rd party plugins via PlaceholderAPI in chat messages and [GUI menus](https://github.com/Angeschossen/General/wiki/GUI-Menus#placeholderapi-placeholders).
 
 # Clickable Chat Messages
 You can make every chat message clickable. Means you can set a hover, command or suggested command (copy to cmd input).
