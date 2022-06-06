@@ -97,6 +97,19 @@ Add `amount: NUMBER` to the item.
 ### Display as enchanted
 Add `enchanted: true` to the item.
 
+### Sound
+Play a sound when a player clicks on the item.
+The `<volume>` and `<pitch>` parameters are optional and may be replaced with the sound's preferred volume and pitch.
+````
+        item:
+          name: 'Name'
+          lore:
+          - 'Lore'
+          material: STONE
+          slots: 26
+          sound: 'BLOCK_NOTE_BLOCK_BASS:<volume>:<pitch>'
+````
+
 ### Execute Commands at Click
 This supports PlaceholderAPI placeholders.
 ````
