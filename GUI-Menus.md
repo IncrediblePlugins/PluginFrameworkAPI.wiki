@@ -41,7 +41,20 @@ These items trigger a complete refresh of the menu when clicked. In the default 
 ### Placeholder
 Item keys starting with the "placeholder_" prefix are placeholders.
 
-# Common Section
+# Common Sounds
+In this section, you can define sounds that apply to a range of items. 
+````
+# These are applied to all items starting with the defined prefix.
+common_sounds:
+  # Play a sound when the item is set in the menu.
+  set:
+    # Each item starting with [item_type]_failure_<name> will have this sound set.
+    # You can still override the "sound_set" for any item in their sections.
+    failure: ENTITY_VILLAGER_NO
+````
+
+
+# Common Items Section
 The common section lets you define items that will apply to every menu.
 Items in the default configuration may not apply to every menu. Only menus that they're meant to apply. In the default configuration, all menus have the same size of 45. Therefore, this size is specified here. You can override any item or setting of the common section in the menu of your choice, by following the instructions here: 
 [How to add your own items.](https://github.com/Angeschossen/General/wiki/GUI-Menus/#add-your-own-items-to-a-menu)
