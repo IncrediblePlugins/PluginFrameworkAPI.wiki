@@ -110,6 +110,14 @@ The `<volume>` and `<pitch>` parameters are optional and may be replaced with th
           sound: 'BLOCK_NOTE_BLOCK_BASS:<volume>:<pitch>'
 ````
 
+### Set Sound
+Plays a sound when the item is set in the menu. This is especially useful for temporary items, that display failures.
+The `<volume>` and `<pitch>` parameters are optional and may be replaced with the sound's preferred volume and pitch.
+````
+      child_failure_page_next:
+        sound_set: ENTITY_VILLAGER_NO:<volume>:<pitch>
+````
+
 ### Execute Commands at Click
 This supports PlaceholderAPI placeholders.
 ````
