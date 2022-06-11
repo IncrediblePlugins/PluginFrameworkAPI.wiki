@@ -51,6 +51,9 @@ common_sounds:
     # Each item starting with [item_type]_failure_<name> will have this sound set.
     # You can still override the "sound_set" for any item in their sections.
     failure: ENTITY_VILLAGER_NO
+  # Play a sound when the item is clicked.
+  set:
+    failure: ENTITY_VILLAGER_NO
 ````
 
 
