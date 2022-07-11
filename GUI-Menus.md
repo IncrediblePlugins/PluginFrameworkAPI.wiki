@@ -146,7 +146,9 @@ This supports PlaceholderAPI placeholders.
           commands:
           - 'say test'
 ````
-
+#### Execute Command as Console
+You can execute a command as the console by wrapping it into `[C]cmd[/C]`. Replace `cmd` with the command of your choice.
+Warning: Only do this if you know what the command does. The console has all permissions. 
 
 # Add your own Items to a Menu
 1. Add the `custom` section to the menu in your GUI file.
