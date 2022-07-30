@@ -13,6 +13,7 @@ Example: pvp-warning: `'#a#&cYou entered a pvp zone.'`
 Just add `#b#` in front of the message.\
 Example: pvp-warning: `'#b#[config]color:green,style:solid,time:6[/config]&cYou entered a pvp zone.'`\
 Whereas color, style and time are optional configuration options. This bossbar would be solid, green and would last 6 seconds.
+Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html) to see a list of available colors.
 
 # Hex Colors
 You can use hex colors by inserting them in this format: `{hex}`\
