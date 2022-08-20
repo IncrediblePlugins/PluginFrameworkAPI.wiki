@@ -1,0 +1,61 @@
+# Concept
+All available events in the plugin's API are able to get some commands attached. These commands can be bound to conditions.
+
+## Event
+Each event has its own section in the events.yml file. An event can have a parent condition attached. This condition must be passed in order for the other conditions even to be checked.
+
+### Available Events
+[Click here for a list of all events of Lands.](https://github.com/Angeschossen/LandsAPI/tree/master/src/main/java/me/angeschossen/lands/api/events)
+
+# Condition Operators
+A condition supports the following operators:
+
+## Logical Operators
+* `&&` And
+* `||` Or
+* `==` Equals
+* `!=` Not equals
+* `>=` Greater or equals (only applicable with numbers)
+* `>` Greater (only applicable with numbers)
+* `<=` Smaller or equals (only applicable with numbers)
+* `<` Smaller (only applicable with numbers)
+
+## Numerical Operators
+* `+` Addition
+* `-` Subtraction
+* `*` Multiplication
+* `/` Division
+
+## Text Operators
+* `==` Equals
+* `!=` Not equals
+
+### Comparing Text
+Text must be enclosed by quotation marks. Example:
+```
+condition: 'player_name=="Steve"'
+```
+
+## Variables
+The variables of each event can be viewed by enabling the `logging.event-variables` option in config.yml.
+You must invoke the event to print all variables and affected player groups to the console.
+
+## Commands
+### Affected Player Groups
+You can execute commands for different groups of players. These players may not be online at command execution.
+Each player group can have multiple conditions with multiple commands attached. Example:
+
+```
+      land_online:
+        1:
+          condition: 'player_lands_own >= 0'
+          commands:
+            - 'say First condition with one command attached.'
+        2:
+          condition: '(player_lands_trusted <= player_lands_own + 2 && player_name=="Steve") || land_name=="Test"'
+          commands: 
+            - 'say Second condition with one command attached.'
+```
+
+### Execute as Console
+[Click here.](https://github.com/Angeschossen/General/wiki/GUI-Menus#execute-command-as-console)
