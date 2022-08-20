@@ -84,21 +84,21 @@ LandOwnerChangeEvent:
     groups:
       player_self:
         1:
-          condition: 'cancelled == false && area_name != null' # purchased area
+          condition: 'area_name != null' # purchased area
           commands:
             - 'msg Hello {owner_new_name}, you''ve purchased the area {area_name}.'
         2:
-          condition: 'cancelled == false && area_name == null' # purchased the whole land
+          condition: 'area_name == null' # purchased the whole land
           commands:
             - 'msg Hello {owner_new_name}, you''ve purchased the whole land {land_name}.'
       land_online:
         1:
-          condition: 'cancelled == false && area_name == null' # purchased the whole land
+          condition: 'area_name == null' # purchased the whole land
           commands:
             - 'msg {player_name} The player {owner_new_name} is now the new owner of your land {land_name}.'
       area_online:
         1:
-          condition: 'cancelled == false && area_name != null' # purchased area
+          condition: 'area_name != null' # purchased area
           commands: # {player_name} will be the player that is part of the "land_trusted" collection.
             - 'msg {player_name} The player {owner_new_name} bought the area {area_name}.'
 ```
