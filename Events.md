@@ -67,28 +67,37 @@ Each player group can have multiple conditions with multiple commands attached. 
 ### Execute as Console
 [Click here.](https://github.com/Angeschossen/General/wiki/GUI-Menus#execute-command-as-console)
 
+# Event Cancellation
+You can cancel an event by setting the condition at the `cancel` option. Later, you can check if the event has been cancelled.
+You might not want to run certain commands, when the event has been cancelled. Therefore, it's highly recommended to check the event cancellation. You can find an example below. 
+ 
+## Cancellation Variables
+* `cancelled` - will equal true if the event has been cancelled by you or any 3rd party plugin
+* `cancelled_self` - will equal true, if the event has been cancelled by your condition.
+
 # Example:
 ```
   LandOwnerChangeEvent:
     condition: 'reason=="BOUGHT"'
+    cancel: 'reason=="UPKEEP"'
     commands:
       player_self:
         1:
-          condition: 'area_name != null' # purchased area
+          condition: 'cancelled == false && area_name != null' # purchased area
           commands:
             - 'msg Hello {owner_new_name}, you''ve purchased the area {area_name}.'
         2:
-          condition: 'area_name == null' # purchased the whole land
+          condition: 'cancelled == false && area_name == null' # purchased the whole land
           commands:
             - 'msg Hello {owner_new_name}, you''ve purchased the whole land {land_name}.'
       land_online:
         1:
-          condition: 'area_name == null' # purchased the whole land
+          condition: 'cancelled == false && area_name == null' # purchased the whole land
           commands: 
             - 'msg {player_name} The player {owner_new_name} is now the new owner of your land {land_name}.'
       area_online:
         1:
-          condition: 'area_name != null' # purchased area
+          condition: 'cancelled == false && area_name != null' # purchased area
           commands: # {player_name} will be the player that is part of the "land_trusted" collection.
             - 'msg {player_name} The player {owner_new_name} bought the area {area_name}.'
 ```
