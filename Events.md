@@ -77,10 +77,11 @@ You might not want to run certain commands, when the event has been cancelled. T
 
 # Example:
 ```
-  LandOwnerChangeEvent:
-    condition: 'reason=="BOUGHT"'
-    cancel: 'reason=="UPKEEP"'
-    commands:
+LandOwnerChangeEvent:
+  cancel: 'reason=="UPKEEP"'
+  commands:
+    condition: 'cancelled == false && reason=="BOUGHT"'
+    groups:
       player_self:
         1:
           condition: 'cancelled == false && area_name != null' # purchased area
@@ -93,7 +94,7 @@ You might not want to run certain commands, when the event has been cancelled. T
       land_online:
         1:
           condition: 'cancelled == false && area_name == null' # purchased the whole land
-          commands: 
+          commands:
             - 'msg {player_name} The player {owner_new_name} is now the new owner of your land {land_name}.'
       area_online:
         1:
