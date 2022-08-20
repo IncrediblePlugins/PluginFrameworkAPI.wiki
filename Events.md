@@ -21,6 +21,12 @@ A condition supports the following operators:
 * `<=` Smaller or equals (only applicable with numbers)
 * `<` Smaller (only applicable with numbers)
 
+### Checking if Variable is set
+Some events are called for different entities, where some variables might be null. Example: The "LandOwnerChangeEvent" can be called for an area, but also for a land. When called for a land, then all `area_...` variables will be null. This allows you to differentiate if the owner was changed for a land or just an area (rental). Example: 
+```
+condition: 'area_name != null' # called for an area
+```
+
 ## Numerical Operators
 * `+` Addition
 * `-` Subtraction
@@ -60,3 +66,29 @@ Each player group can have multiple conditions with multiple commands attached. 
 
 ### Execute as Console
 [Click here.](https://github.com/Angeschossen/General/wiki/GUI-Menus#execute-command-as-console)
+
+# Example:
+```
+  LandOwnerChangeEvent:
+    condition: 'reason=="BOUGHT"'
+    commands:
+      player_self:
+        1:
+          condition: 'area_name != null' # purchased area
+          commands:
+            - 'msg Hello {owner_new_name}, you''ve purchased the area {area_name}.'
+        2:
+          condition: 'area_name == null' # purchased the whole land
+          commands:
+            - 'msg Hello {owner_new_name}, you''ve purchased the whole land {land_name}.'
+      land_online:
+        1:
+          condition: 'area_name == null' # purchased the whole land
+          commands: 
+            - 'msg {player_name} The player {owner_new_name} is now the new owner of your land {land_name}.'
+      area_online:
+        1:
+          condition: 'area_name != null' # purchased area
+          commands: # {player_name} will be the player that is part of the "land_trusted" collection.
+            - 'msg {player_name} The player {owner_new_name} bought the area {area_name}.'
+```
