@@ -6,6 +6,7 @@ Each event has its own section in the events.yml file. An event can have a paren
 
 ### Available Events
 [Click here for a list of all events of Lands.](https://github.com/Angeschossen/LandsAPI/tree/master/src/main/java/me/angeschossen/lands/api/events)
+Whenever a new event gets added, you need to manually configure it in events.yml, if you want to execute commands for it.
 
 # Condition Operators
 A condition supports the following operators:
