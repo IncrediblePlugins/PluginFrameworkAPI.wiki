@@ -16,6 +16,7 @@ A condition supports the following operators:
 * `||` Or
 * `==` Equals
 * `!=` Not equals
+* `!` Negation
 * `>=` Greater or equals (only applicable with numbers)
 * `>` Greater (only applicable with numbers)
 * `<=` Smaller or equals (only applicable with numbers)
