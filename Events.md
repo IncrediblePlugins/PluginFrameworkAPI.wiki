@@ -1,3 +1,5 @@
+# If there's an error at when a condition is checked, you most likely have a mistake in your condition (syntax).
+
 # Concept
 All available events in the plugin's API are able to get some commands attached. These commands can be bound to conditions.
 
