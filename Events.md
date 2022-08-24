@@ -41,7 +41,6 @@ condition: 'area_name != null' # called for an area
 * `!=` Not equals
 * `tolowercase "Text ABC"` will change `Text ABC` to `text abc`
 * `contains` Contains text
-* `containsignorecase` Some as `contains`, but this ignores upper and lower case differences.
 
 ### Comparing Text
 Text must be enclosed by quotation marks. Example:
@@ -55,6 +54,11 @@ You must invoke the event to print all variables and affected player groups to t
 
 ## Lists
 You can define a list of objects (including logical expressions) by surrounding them by `[]` and separating list items by `,`.
+
+## Operators
+* `contains` Contains
+* `tolowercase` Turns `["aBc"]` into `["abc"] `
+
 Example:
 ```
 condition: '["abc", "def"] equals ["abc", "fed"]'
