@@ -40,7 +40,7 @@ condition: 'area_name != null' # called for an area
 * `==` Equals
 * `!=` Not equals
 * `contains` Contains text
-* `contains` Some as `contains`, but this ignores upper and lower case differences.
+* `containsignorecase` Some as `contains`, but this ignores upper and lower case differences.
 
 ### Comparing Text
 Text must be enclosed by quotation marks. Example:
