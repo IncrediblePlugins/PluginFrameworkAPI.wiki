@@ -39,6 +39,8 @@ condition: 'area_name != null' # called for an area
 ## Text Operators
 * `==` Equals
 * `!=` Not equals
+* `contains` Contains text
+* `contains` Some as `contains`, but this ignores upper and lower case differences.
 
 ### Comparing Text
 Text must be enclosed by quotation marks. Example:
@@ -49,6 +51,13 @@ condition: 'player_name=="Steve"'
 ## Variables
 The variables of each event can be viewed by enabling the `logging.event-variables` option in config.yml.
 You must invoke the event to print all variables and affected player groups to the console.
+
+## Lists
+You can define a list of objects (including logical expressions) by surrounding them by `[]` and separating list items by `,`.
+Example:
+```
+condition: '["abc", "def"] equals ["abc", "fed"]'
+```
 
 ## Commands
 ### Affected Player Groups
