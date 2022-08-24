@@ -55,7 +55,7 @@ You must invoke the event to print all variables and affected player groups to t
 ## Lists
 You can define a list of objects (including logical expressions) by surrounding them by `[]` and separating list items by `,`.
 
-## Operators
+### Operators
 * `contains` Contains
 * `tolowercase` Turns `["aBc"]` into `["abc"] `
 
