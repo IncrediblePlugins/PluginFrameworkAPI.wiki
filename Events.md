@@ -39,7 +39,7 @@ condition: 'area_name != null' # called for an area
 ## Text Operators
 * `==` Equals
 * `!=` Not equals
-* `tolowercase` The text `"Text ABC"` will change `Text ABC` to `text abc`
+* `tolowercase "Text ABC"` will change `Text ABC` to `text abc`
 * `contains` Contains text
 
 ### Comparing Text
