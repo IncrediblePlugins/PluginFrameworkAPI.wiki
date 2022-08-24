@@ -61,7 +61,8 @@ You can define a list of objects (including logical expressions) by surrounding 
 
 Example:
 ```
-condition: '["abc", "def"] equals ["abc", "fed"]'
+condition: '["abc", "def"] contains ["abc"]' # = true
+condition: '["abc", "def"] equals ["abc", "fed"]' = false
 ```
 
 ## Commands
