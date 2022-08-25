@@ -49,7 +49,7 @@ condition: 'player_name=="Steve"'
 ```
 
 ## Variables
-The variables of each event can be viewed by enabling the `logging.event-variables` option in config.yml.
+The variables of each event can be viewed by enabling the `logging.debug` option in config.yml.
 You must invoke the event to print all variables and affected player groups to the console.
 
 ## Lists
