@@ -50,7 +50,7 @@ condition: 'player_name=="Steve"'
 
 ## Variables
 The variables of each event can be viewed by enabling the `logging.debug` option in config.yml.
-You must invoke the event to print all variables and affected player groups to the console.
+You must invoke the event to print all variables and affected player groups to the console. PlaceholderAPI placeholders are supported for both conditions and commands.
 
 ## Lists
 You can define a list of objects (including logical expressions) by surrounding them by `[]` and separating list items by `,`.
