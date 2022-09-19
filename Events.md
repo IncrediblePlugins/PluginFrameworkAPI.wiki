@@ -39,8 +39,8 @@ condition: 'area_name != null' # called for an area
 ## Text Operators
 * `==` Equals
 * `!=` Not equals
-* `tolowercase "Text ABC"` will change `Text ABC` to `text abc`
-* `contains` Contains text
+* `tolowercase("Text ABC")` will change `Text ABC` to `text abc`
+* `variable_or_text contains("text")` Contains text, whereas `variable_or_text` can be a variable or "text".
 
 ## Player related
 * `haspermission("permission")` Check if a player has a permission. Replace `permission` with a permission of your choice.
