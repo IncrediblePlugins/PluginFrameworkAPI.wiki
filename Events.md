@@ -42,6 +42,9 @@ condition: 'area_name != null' # called for an area
 * `tolowercase "Text ABC"` will change `Text ABC` to `text abc`
 * `contains` Contains text
 
+## Player related
+* `haspermission("permission")` Check if a player has a permission. Replace `permission` with a permission of your choice.
+
 ### Comparing Text
 Text must be enclosed by quotation marks. Example:
 ```
@@ -68,7 +71,7 @@ condition: '["abc", "def"] equals ["abc", "fed"]' = false
 ## Commands
 ### Affected Player Groups
 You can execute commands for different groups of players. These players may not be online at command execution.
-Each player group can have multiple conditions with multiple commands attached. Example:
+Each player group can have multiple conditions with multiple commands attached. The condition is checked for every individual player that is part of this group. You can get the player's name or UUID by using `this_name` and `this_uuid` as a variable. Example:
 
 ```
       land_online:
