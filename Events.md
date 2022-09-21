@@ -43,7 +43,7 @@ condition: 'area_name != null' # called for an area
 * `variable_or_text contains("text")` Contains text, whereas `variable_or_text` can be a variable or "text".
 
 ## Player related
-* `haspermission("permission")` Check if a player has a permission. Replace `permission` with a permission of your choice. You can specify a player by using `haspermission([player_uuid, "permission"])` where `player_uuid` is a provided variable from the event.
+* `haspermission("permission")` Check if a player has a permission. Replace `permission` with a permission of your choice. You can specify a player by using `haspermission([player_uuid, "permission"])` where `player_uuid` is a provided variable from the event that must end in "_uuid".
 
 ### Comparing Text
 Text must be enclosed by quotation marks. Example:
