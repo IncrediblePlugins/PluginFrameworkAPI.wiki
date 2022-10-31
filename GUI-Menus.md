@@ -6,6 +6,7 @@ PlaceholderAPI placeholders are supported in all menus, titles, items and comman
 
 # Remove a Menu from `/<cmd> menu`
 Add `menu-cmd: false` to the menu.
+If you want to disable an item, look [here](https://github.com/Angeschossen/General/wiki/GUI-Menus#disable-items).
 
 # Hex Colors
 You can use hex colors by inserting them in this format: `{hex}`\
