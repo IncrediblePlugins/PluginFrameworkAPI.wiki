@@ -4,7 +4,7 @@ Messages file: /plugins/<plugin>/Language
 ## As a Title
 Just add `#t#` in front of the message.\
 Example: pvp-warning: `'#t#[config]in:10,stay:60,out:5[/config]&cYou entered a pvp zone.[newline]Subtitle (optional)[newline]Actionbar (optional)'`\
-Whereas in is the fade in time, stay the stay time and out the fade out time. These are provided in ticks (20 ticks = 1 second) and are optional. This title would fade in half a second, stay for 3 seconds and fade out for 0,25 seconds.
+Whereas in is the fade in time, stay the stay time and out the fade out time. These are provided in ticks (20 ticks = 1 second) and are optional. This title would fade in half a second, stay for 3 seconds and fade out for 0.25 seconds. The times in this example are the default ones.
 
 ## As an Actionbar
 Just add `#a#` in front of the message.\
