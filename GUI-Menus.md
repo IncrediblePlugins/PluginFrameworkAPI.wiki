@@ -114,6 +114,17 @@ Add `amount: NUMBER` to the item.
 ### Display as enchanted
 Add `enchanted: true` to the item.
 
+### Specific enchantments
+The format is as follows: `namespace:enchantment:level`\
+Whereas, `namespace` is either "minecraft" for vanilla enchantments or a custom namespace for enchantments from 3rd party plugins. A custom namespace depends on which one the 3rd party plugin developer chose. `enchantment` equals the enchantment name. `level` is optional.
+````
+          carrot:
+            name: 'A sharp Carrot'
+            enchants:
+              - 'minecraft:sharpness'
+            material: 'CARROT'
+````
+
 ### Click Sound
 Play a sound when a player clicks on the item.
 The `<volume>` and `<pitch>` parameters are optional and may be replaced with the sound's preferred volume and pitch.
