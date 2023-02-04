@@ -162,6 +162,9 @@ This supports PlaceholderAPI placeholders.
 You can execute a command as the console by wrapping it into `[C]cmd[/C]`. Replace `cmd` with the command of your choice.
 Warning: Only do this if you know what the command does. The console has all permissions. 
 
+#### Close Menu
+If you want to close a menu for a player, you can use the `/<plugin> menu close` command. Just replace `<plugin>` with the name of the plugin. Example: `/lands menu close`.
+
 # Add your own Items to a Menu
 1. Add the `custom` section to the menu in your GUI file.
 2. Configure the in the same format as default items. You can also override items from the [common section](https://github.com/Angeschossen/General/wiki/GUI-Menus/#common-section).
