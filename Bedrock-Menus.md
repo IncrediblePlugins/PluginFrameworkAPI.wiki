@@ -1,3 +1,5 @@
+To use this functionality, floodgate must be installed on the server.
+
 # Button Icons
 Most buttons can have an image.
 
