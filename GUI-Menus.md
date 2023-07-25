@@ -1,6 +1,6 @@
 # General
 The GUI file is located under: /plugins/PLUGINNAME/Language.
-For Bedrock menus, please see this page: https://github.com/Angeschossen/PluginFrameworkAPI/wiki/Bedrock-Menus
+For Bedrock client menus, please see this page: https://github.com/Angeschossen/PluginFrameworkAPI/wiki/Bedrock-Menus
 
 # PlaceholderAPI Placeholders
 PlaceholderAPI placeholders are supported in all menus, titles, items and commands.
