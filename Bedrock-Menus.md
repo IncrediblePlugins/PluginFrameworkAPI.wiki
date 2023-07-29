@@ -1,3 +1,5 @@
+# General
+The GUI file is located under: /plugins/PLUGINNAME/Language.
 To use this functionality, floodgate must be installed on the server.
 
 # Button Icons
@@ -17,3 +19,6 @@ Notice that `image` is set to the path of the texture in the resource pack. You 
         name: '&4Back'
         image: 'https://example.com/someimage.png'
 ````
+
+# Disabling Buttons, Commands etc.
+Bedrock buttons support the same features as vanilla items, except you can't set enchantments to the buttons, etc. More info: https://github.com/Angeschossen/PluginFrameworkAPI/wiki/GUI-Menus
