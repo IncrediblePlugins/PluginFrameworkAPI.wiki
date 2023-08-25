@@ -1,4 +1,4 @@
-Messages file: /plugins/<plugin>/Language
+Messages file: `/plugins/<plugin>/Language`
 
 # Display a Message
 ## As a Title
