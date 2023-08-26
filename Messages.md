@@ -86,7 +86,7 @@ Just insert `[noprefix]` in front of the message. Example:
 ```
 
 # Filter Swear Words and forbidden Names
-Edit the 'swear-words' list in your language file.
+Edit the 'swear-words' list in your language file. They are case-insensitive. 
 Example:
 ````
 swear-words:
