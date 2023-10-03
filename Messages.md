@@ -1,4 +1,5 @@
 Messages file: `/plugins/<plugin>/Language`
+You can place multiple locales in the plugin's "Language" folder to display different locales depending on the player's locale.
 
 # Display a Message
 ## As a Title
