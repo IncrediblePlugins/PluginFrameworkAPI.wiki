@@ -28,3 +28,5 @@ Custom heads have a long material value, like this:
           material: skin:fcfe84ce479454d3c419d24eeeb867d418d140d9a410ed7dc2ede59cc2d35eff
           slots: 30
 ````
+
+### For the plugin Lands you need to do the same thing for all role icons in roles.yml.
