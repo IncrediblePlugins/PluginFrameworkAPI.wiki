@@ -22,3 +22,6 @@ Notice that `image` is set to the path of the texture in the resource pack. You 
 
 # Disabling Buttons, Commands etc.
 Bedrock buttons support the same features as vanilla items, except you can't set enchantments to the buttons, etc. More info: https://github.com/Angeschossen/PluginFrameworkAPI/wiki/GUI-Menus
+
+# If Bedrock Menus don't open
+Please follow the floodgate installation instructions for both "Paper / Spigot" and "Proxy Servers" (if you use a proxy): https://wiki.geysermc.org/floodgate/setup
