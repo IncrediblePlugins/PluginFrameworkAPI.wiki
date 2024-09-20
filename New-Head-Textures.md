@@ -17,7 +17,7 @@ Custom heads have a long material value, like this:
 2. You can find custom head skin URL's at: https://minecraft-heads.com/custom-heads
 3. Pick the head you want.
 4. Then copy the Minecraft-URL ID:\
-![](https://i.imgur.com/szoALmH.png)
+![](https://i.imgur.com/1KuKyXA.png)
 5. Add the copied value to the item by setting `material` to `skin:<the copied value>`
 ````
         management:
