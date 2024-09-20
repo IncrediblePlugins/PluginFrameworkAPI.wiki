@@ -7,7 +7,7 @@ Custom heads have a long material value, like this:
 ````
         management:
           lore:
-          - '&8✖ &7Toggle administratoral flags like'
+          - '&8✖ &7Toggle administrator flags like'
           - '   &7trusting players, claiming etc.'
           name: '&6&lManagement Flags'
           material: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmVjODVhOWVhOTgzZTcwZGJlMDIxZWU5NmUxMDg3ZmY4MGU0YjcwODRhMzM2NTFkYjJhMjYyODAxMmMyMzcwZiJ9fX0=
@@ -17,7 +17,7 @@ Custom heads have a long material value, like this:
 2. You can find custom head skin URL's at: https://minecraft-heads.com/custom-heads
 3. Pick the head you want.
 4. Then copy the Minecraft-URL ID:\
-![](https://i.imgur.com/1KuKyXA.png)
+![](https://i.imgur.com/KZxu6Jh.png)
 5. Add the copied value to the item by setting `material` to `skin:<the copied value>`
 ````
         management:
@@ -25,8 +25,8 @@ Custom heads have a long material value, like this:
           - '&8✖ &7Toggle administratoral flags like'
           - '   &7trusting players, claiming etc.'
           name: '&6&lManagement Flags'
-          material: skin:fcfe84ce479454d3c419d24eeeb867d418d140d9a410ed7dc2ede59cc2d35eff
+          material: skin:http://textures.minecraft.net/texture/17e4a316322ff14b8bdc8c9cbe0751f06d1798b22c34929a8cd403811667b37b
           slots: 30
 ````
 
-### For the plugin Lands you need to do the same thing for all role icons in roles.yml.
+### For the plugin Lands, you need to do the same thing for all role icons in roles.yml.
