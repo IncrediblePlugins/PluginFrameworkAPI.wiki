@@ -199,3 +199,17 @@ If you want to close a menu for a player, you can use the `/<plugin> menu close`
 
 # Conflicting Slot Ranges
 If you get a warning in your console that items have conflicting slot ranges, you need to edit your GUI file. Find the conflicting items and edit their slots in a way that they don't overlap and don't exceed the size of the menu. Otherwise, items might not display correctly.
+
+# Custom Head Textures
+Just use `skin:<minecraft-url>` as the material for an item. Example:
+````
+        item:
+          name: 'Name'
+          lore:
+          - 'Lore'
+          material: skin:http://textures.minecraft.net/texture/18c0ca8fae701314330fdfdded3445e4542a3597b70d38f47d75111eb04104b8
+          slots: 26
+````
+
+You can find the URL on pages like [minecraft-heads.com](https://minecraft-heads.com/). Example:
+![](https://imgur.com/nENavTq.png)
