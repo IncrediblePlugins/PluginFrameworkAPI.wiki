@@ -164,6 +164,9 @@ This supports PlaceholderAPI placeholders.
 You can execute a command as the console by wrapping it into `[C]cmd[/C]`. Replace `cmd` with the command of your choice.
 Warning: Only do this if you know what the command does. The console has all permissions. 
 
+#### Open Menu
+If you want to open a specific menu for a player, you can use `/<plugin> menu <menu> [args]`. This may not be available for all plugins.
+
 #### Close Menu
 If you want to close a menu for a player, you can use the `/<plugin> menu close` command. Just replace `<plugin>` with the name of the plugin. Example: `/lands menu close`.
 
