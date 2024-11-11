@@ -18,8 +18,8 @@ Whereas color, style and time are optional configuration options. This bossbar w
 Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html) to see a list of available colors.
 
 # Hex Colors
-You can use hex colors by inserting them in this format: `{hex}`\
-Example: {#4287f5}
+You can use hex colors by just adding the hex color code in front of any text.\
+Example: #4287f5SomeFancyName where `#4287f5` is the hex color code and `SomeFancyName` the colored text.
 
 # PlaceholderAPI
 You can use placeholders from 3rd party plugins via PlaceholderAPI in chat messages and [GUI menus](https://github.com/Angeschossen/General/wiki/GUI-Menus#placeholderapi-placeholders).
